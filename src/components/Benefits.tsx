@@ -5,33 +5,33 @@ const Benefits: React.FC = () => {
   const benefits = [
     {
       icon: Video,
-      title: "📺 Dicas Práticas em Vídeo",
-      description: "Acesse dicas valiosas sobre maternidade, amamentação e cuidados com o bebê em vídeos explicativos."
+      title: "📺 Consejos Prácticos en Video",
+      description: "Accede a valiosos consejos sobre maternidad, lactancia y cuidado del bebé en videos explicativos."
     },
     {
       icon: Smartphone,
-      title: "📱 Acesso Imediato + App no Celular",
-      description: "Estude onde quiser, quando quiser."
+      title: "📱 Acceso Inmediato + App en el Celular",
+      description: "Estudia donde quieras, cuando quieras."
     },
     {
       icon: Wrench,
-      title: "🧶 Materiais Acessíveis",
-      description: "Use materiais simples e acessíveis — fio, agulha e enchimento."
+      title: "🧶 Materiales Accesibles",
+      description: "Usa materiales simples y accesibles: hilo, aguja y relleno."
     },
     {
       icon: Users,
-      title: "💡 Perfeito Para Iniciantes",
-      description: "Não é necessário ter feito crochê antes. É ideal para todas as idades e níveis."
+      title: "💡 Perfecto Para Principiantes",
+      description: "No es necesario haber hecho crochet antes. Es ideal para todas las edades y niveles."
     },
     {
       icon: Gift,
-      title: "🎁 4 Bônus Exclusivos",
-      description: "Lista de Fornecedores, Aula de Precificação, Como Fotografar para Vender e Como Embalar e Enviar com Economia."
+      title: "🎁 4 Bonos Exclusivos",
+      description: "Lista de Proveedores, Clase de Precios, Cómo Fotografiar para Vender y Cómo Empacar y Enviar con Economía."
     },
     {
       icon: Award,
-      title: "🧸 Cuidados com Amor",
-      description: "Aprenda tudo o que precisa para oferecer o melhor cuidado e carinho para o seu bebê."
+      title: "🧸 Cuidados con Amor",
+      description: "Aprende todo lo que necesitas para brindar el mejor cuidado y cariño a tu bebé."
     }
   ];
 
@@ -39,7 +39,7 @@ const Benefits: React.FC = () => {
     <section className="py-12 px-4 bg-gray-50">
       <div className="container mx-auto max-w-6xl">
         <h3 className="text-3xl md:text-4xl font-black text-center text-gray-800 mb-10 leading-tight">
-          Resumo de Tudo o Que Você Vai Receber
+          Resumen de Todo lo Que Vas a Recibir
         </h3>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -47,10 +47,10 @@ function App() {
       <footer className="bg-gray-800 text-white py-8 px-4 text-center">
         <div className="container mx-auto max-w-4xl mt-6">
           <p className="text-xs opacity-80">
-            © 2025 Guia Materno - Todos os direitos reservados
+            © 2025 Guía Materna - Todos los derechos reservados
           </p>
           <p className="text-xs opacity-80 mt-2">
-            Instrutora: Heloísa Santos
+            Instructora: Heloísa Santos
           </p>
         </div>
       </footer>
