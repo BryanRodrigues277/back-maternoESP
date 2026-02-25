@@ -3,7 +3,7 @@ import { Shield } from 'lucide-react';
 
 const FinalUrgency: React.FC = () => {
   const handleFinalCTAClick = () => {
-    window.open('https://heloisa-artesa.pay.yampi.com.br/r/MRDGW12UDL', '_blank');
+    window.open('https://heloisa-artesa.pay.yampi.com.br/r/AAXN5LOXLO', '_blank');
   };
 
   return (
@@ -30,7 +30,7 @@ const FinalUrgency: React.FC = () => {
               onClick={handleFinalCTAClick}
               className="bg-green-600 hover:bg-green-700 text-white font-bold text-xl md:text-2xl py-6 px-10 rounded-lg shadow-2xl transform hover:scale-105 transition-all duration-300 w-full max-w-2xl mx-auto mb-6"
             >
-              GARANTIR ACESSO IMEDIATO POR $ 4,95
+              GARANTIR ACESSO IMEDIATO POR R$ 13,50
             </button>
 
             {/* Texto de Apoio */}

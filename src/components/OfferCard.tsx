@@ -4,7 +4,7 @@ import guiaOffer from '../assets/guia-materno-offer.jpg';
 
 const OfferCard: React.FC = () => {
   const handleCTAClick = () => {
-    window.open('https://pay.hotmart.com/S104393760F?off=l64yqicd', '_blank');
+    window.open('https://heloisa-artesa.pay.yampi.com.br/r/AAXN5LOXLO', '_blank');
   };
 
   return (
@@ -43,7 +43,7 @@ const OfferCard: React.FC = () => {
             {/* Preço Original Riscado */}
             <div className="text-center">
               <span className="text-2xl text-gray-400 line-through font-medium">
-                De $ 9,90
+                De R$ 27,00
               </span>
             </div>
 
@@ -76,7 +76,7 @@ const OfferCard: React.FC = () => {
             </style>
             <div className="text-center">
               <div id="big-price">
-                $ 4,95
+                R$ 13,50
               </div>
             </div>
 
